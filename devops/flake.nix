@@ -4,14 +4,9 @@
 {
   description = "VLESS / VMess proxy manager (xray-core) with CLI and GUI";
 
-  nixConfig = {
-    extra-substituters = "https://cache.nixos.org";
-    extra-trusted-public-keys = "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=";
-  };
-
   inputs = {
-    # Same NixOS 25.05 pin as ../librelane/devops/.tack
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05?rev=ac62194c3917d5f474c1a844b6fd6da2db95077d";
+    # Same NixOS 25.05 revision as ../librelane/devops/.tack (pin by commit).
+    nixpkgs.url = "github:NixOS/nixpkgs/ac62194c3917d5f474c1a844b6fd6da2db95077d";
   };
 
   outputs =

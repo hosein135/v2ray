@@ -129,12 +129,11 @@ source_nix_profile() {
 }
 
 enable_flakes() {
+    # Only settings untrusted users may set via NIX_CONFIG.
+    # (trusted-public-keys / tarball-ttl / substituters are restricted.)
     export NIX_PATH=""
     export NIX_CONFIG="${NIX_CONFIG:-}
 experimental-features = nix-command flakes
-substituters = https://cache.nixos.org
-trusted-public-keys = cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
-tarball-ttl = 31536000
 warn-dirty = false
 "
 }
