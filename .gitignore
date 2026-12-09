@@ -1,0 +1,11 @@
+.proxy-data/
+.proxy-bootstrap/
+.proxy-nix-ready
+*.pyc
+__pycache__/
+.venv/
+.result/
+result
+.DS_Store
+*.log
+.direnv/
